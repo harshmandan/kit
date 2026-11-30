@@ -1,5 +1,13 @@
 # @sveltejs/kit
 
+## 3.4.2
+
+### Patch Changes
+
+- fix: include a statically imported chunk and its CSS in a page's preloads when another import reaches it dynamically first ([#17347](https://github.com/sveltejs/kit/pull/17347))
+
+- fix: stop the false `window.fetch` warning in Firefox when awaiting a remote function in `load` ([#17867](https://github.com/sveltejs/kit/pull/17867))
+
 ## 3.4.1
 
 ### Patch Changes
